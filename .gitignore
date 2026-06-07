@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+*.log
+logs/
+.DS_Store
+coverage/
+.wallet/
+wallet/
+fabric-network/connection-org1.json
+fabric-network/organizations/peerOrganizations/
+fabric-network/organizations/ordererOrganizations/
+fabric-network/configtx/channel-artifacts/
+*.tar.gz

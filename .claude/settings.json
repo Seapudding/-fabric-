@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx jest *)",
+      "Bash(docker --version)",
+      "Bash(docker-compose --version)",
+      "Bash(docker compose *)",
+      "Bash(npm --version)",
+      "Bash(pg_isready)",
+      "Bash(psql --version)",
+      "Bash(redis-cli ping *)",
+      "Bash(npx nest *)",
+      "Bash(curl -s http://localhost:3000/api/auth/login -X POST -H \"Content-Type: application/json\" -d '{\"username\":\"admin\",\"password\":\"admin123\"}')",
+      "Bash(npm ls *)",
+      "Bash(npm rm *)",
+      "Bash(npm i *)",
+      "Bash(node dist/main.js)",
+      "Bash(curl -s -X POST http://localhost:3000/api/auth/login -H \"Content-Type: application/json\" -d '{\"username\":\"admin\",\"password\":\"admin123\"}')",
+      "Bash(curl -s http://localhost:3000/api/ratings/rounds)",
+      "Bash(npx vite *)"
+    ]
+  }
+}

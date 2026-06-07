@@ -1,0 +1,1 @@
+export { AnonymousRatingContract } from './contract';

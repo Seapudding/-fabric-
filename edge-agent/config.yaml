@@ -1,0 +1,14 @@
+# Edge Node Configuration
+# IMPORTANT: Default enabled=false — node does NOT auto-start
+
+nodeId: "edge-agent-local"
+enabled: false
+mode: "client"
+serverRegistry: "https://api.example.com/api/nodes/heartbeat"
+heartbeatIntervalSeconds: 30
+maxCpuPercent: 20
+maxMemoryMB: 512
+maxBandwidthMbps: 5
+allowRelayStaticAssets: true
+allowRelayPrivateData: false
+allowRunFabricPeer: false
